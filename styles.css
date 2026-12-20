@@ -73,8 +73,10 @@ p { margin: 0 0 1em; }
 
 /* Hero */
 .hero {
-  padding: 72px 0 56px;
-  background: linear-gradient(180deg, #e8f4fc 0%, #ffffff 100%);
+  padding: 72px 0 190px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.72) 45%, rgba(255, 255, 255, 0.12) 100%),
+    url("hero-truck.webp") center 62% / cover no-repeat;
 }
 .hero h1 {
   font-size: 3rem;
