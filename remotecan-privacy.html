@@ -19,24 +19,34 @@
 <h1>RemoteCan Privacy Policy</h1>
 <p class="updated">Last updated: December 26, 2026</p>
 
-<p>RemoteCan is a smart TV remote app provided by <strong>1372360 B.C. Ltd.</strong> of Fort St. John, British Columbia, Canada (&ldquo;we,&rdquo; &ldquo;us,&rdquo; &ldquo;our&rdquo;). This policy explains what RemoteCan does with your information. The short answer: we collect none of it. This version of RemoteCan runs entirely on your phone with sample TVs built in, and its only contact with the internet is downloading its typefaces from Google Fonts.</p>
+<p>RemoteCan is a smart TV remote app provided by <strong>1372360 B.C. Ltd.</strong> of Fort St. John, British Columbia, Canada (&ldquo;we,&rdquo; &ldquo;us,&rdquo; &ldquo;our&rdquo;). This policy explains what RemoteCan does with your information. The short answer: we collect none of it. RemoteCan talks to your TVs over your own home Wi-Fi network, stores its pairing information only on your phone, and sends nothing to us or to anyone else &mdash; its only other internet traffic is downloading its typefaces from Google Fonts.</p>
 
 <h2>1. The short version</h2>
 <ul>
-  <li>RemoteCan is a big-button remote for modern smart TVs, designed to work with TVs on your home Wi-Fi.</li>
-  <li>This version of RemoteCan is a preview of that remote: the TVs it lists are samples, and its buttons answer an on-screen TV picture inside the app. It does <strong>not</strong> find, pair with, or control a real TV, and it sends nothing over your Wi-Fi network.</li>
-  <li>We do <strong>not collect</strong> your personal information. We do not sell it, and we do not share it, because we never receive it.</li>
+  <li>RemoteCan is a big-button remote for Roku TVs and Roku players, LG webOS TVs, and Samsung Tizen TVs (2016 and newer) on your home Wi-Fi.</li>
+  <li>RemoteCan finds TVs on your local network, pairs with them (the TV asks you to approve the connection on its screen; some TVs show a PIN), and sends remote commands to them. All of that traffic travels <strong>only between your phone and your TV, on your home network</strong>.</li>
+  <li>We do <strong>not collect</strong> your personal information. We do not sell it, and we do not share it, because we never receive it. We run no server that RemoteCan reports to.</li>
   <li>RemoteCan contains <strong>no analytics trackers</strong> and no advertising trackers.</li>
-  <li>RemoteCan has no user accounts and no sign-in of its own. There is nothing to log in to and nothing stored on a server.</li>
-  <li>When your phone is online, the app downloads its typefaces from Google Fonts so its screens display as designed. That is the app&rsquo;s only internet traffic (see section 5).</li>
+  <li>RemoteCan has no user accounts and no sign-in of its own.</li>
+  <li>Pairing information the TV gives the app (see section 3) is stored <strong>only on your phone</strong>, in the app&rsquo;s private storage, and is only ever sent back to the TV that issued it.</li>
+  <li>When your phone is online, the app also downloads its typefaces from Google Fonts so its screens display as designed (see section 6).</li>
   <li>Subscriptions are processed by Google Play. We never receive, see, or store your payment card details.</li>
 </ul>
 
 <h2>2. How RemoteCan works</h2>
-<p>Everything in this version of RemoteCan runs inside the app on your phone. The remote screens, the sample TV list, and the on-screen TV picture are bundled with the app itself. When you tap a button, the tap is handled on your device and changes only the picture inside the app. Nothing about your TVs, your home network, or the buttons you tap is recorded or sent anywhere. RemoteCan is being built to control smart TVs over Wi-Fi; before a version that does that is released, this policy will be updated to describe exactly what it involves (see section 10).</p>
+<p>When you tap Scan, RemoteCan looks for TVs on the same Wi-Fi network as your phone, using the standard discovery methods those TVs themselves advertise (SSDP and mDNS). You can also add a TV by typing its IP address. When you connect, the TV&rsquo;s own pairing flow runs: Samsung and LG TVs ask on screen whether to allow the connection, and some LG TVs display a PIN for you to type into the app. Roku TVs are controlled through Roku&rsquo;s own local control setting.</p>
+<p>After pairing, the buttons in RemoteCan send commands to your TV using each maker&rsquo;s published local remote protocol: Roku&rsquo;s External Control Protocol, LG&rsquo;s webOS remote service, and Samsung&rsquo;s TV remote service. That includes power, volume, channel and navigation keys, text you type for the TV&rsquo;s search box, touchpad movements (on LG TVs, which accept pointer input), and launching streaming apps installed on the TV. None of these commands, and nothing you type, is sent to us or to any third party &mdash; they go directly from your phone to your TV over your home network, and that is all the TV protocols themselves do.</p>
 
-<h2>3. What we collect</h2>
-<p><strong>Nothing.</strong> RemoteCan does not collect, transmit, or store on any server:</p>
+<h2>3. What is stored on your phone</h2>
+<p>So that you do not have to pair every time, RemoteCan keeps the following in its private app storage <strong>on your phone only</strong>:</p>
+<ul>
+  <li>The TVs you have added or paired: their brand, the name and model the TV reports, and their address (IP and, where the TV provides it, MAC address, used to wake a sleeping TV) on your home network.</li>
+  <li>The pairing credential each TV issues: an LG &ldquo;client-key&rdquo; or a Samsung pairing token. This is a key between your phone and your TV. It is never sent anywhere except back to that TV.</li>
+</ul>
+<p>This information never leaves your phone. You can delete it at any time: remove a TV inside the app (which deletes its stored pairing), clear the app&rsquo;s storage in your phone&rsquo;s settings, or uninstall the app.</p>
+
+<h2>4. What we collect</h2>
+<p><strong>Nothing.</strong> RemoteCan does not collect, transmit to us, or store on any server:</p>
 <ul>
   <li>Your name, email address, or any account credentials (RemoteCan has no accounts)</li>
   <li>Your location</li>
@@ -44,44 +54,51 @@
   <li>Your activity in other apps or across the internet</li>
   <li>Device identifiers used for tracking or advertising</li>
   <li>Usage analytics, crash reports, or diagnostic logs sent to us</li>
-  <li>Any record of your TVs, your home network, or how you use the remote</li>
+  <li>Any record of your TVs, your home network, the buttons you tap, or the text you type for your TV</li>
 </ul>
 <p>If you email us for support, we will of course receive the email address and message you choose to send. We use that only to reply to you.</p>
 
-<h2>4. Permissions the app asks for</h2>
+<h2>5. Permissions the app asks for</h2>
 <ul>
-  <li><strong>Internet</strong> &mdash; in this version, used only to download the app&rsquo;s typefaces (fonts) from Google Fonts. The app does not use internet access to send your information anywhere, and we run no server for it to send information to.</li>
+  <li><strong>Internet</strong> &mdash; used to talk to your TVs over your home network (the TV remote protocols run over the local network) and to download the app&rsquo;s typefaces from Google Fonts. The app does not use internet access to send your information anywhere, and we run no server for it to send information to.</li>
+  <li><strong>View network connections (ACCESS_NETWORK_STATE)</strong> and <strong>View Wi-Fi connections (ACCESS_WIFI_STATE)</strong> &mdash; used to work with the home Wi-Fi network while finding and connecting to TVs.</li>
+  <li><strong>Change Wi-Fi multicast state (CHANGE_WIFI_MULTICAST_STATE)</strong> &mdash; lets the phone hear TVs announce themselves during a scan (SSDP/mDNS discovery). This is how the TVs are found; it is not used at any other time.</li>
 </ul>
-<p>RemoteCan does not request location, contacts, camera, microphone, or storage access to your personal files.</p>
+<p>RemoteCan does not request location, contacts, camera, microphone, or storage access to your personal files. It does not ask for Android&rsquo;s nearby-devices permission: TVs are found by their network addresses, not by Bluetooth or location.</p>
 
-<h2>5. Sharing</h2>
+<h2>6. Sharing</h2>
 <p>We do not share your personal information with anyone, because we do not collect any. We do not sell personal information. There are no third-party analytics, advertising, or tracking services embedded in RemoteCan.</p>
-<p>One technical point, so this policy is exact: when your phone is online, the app downloads its typefaces from Google Fonts (fonts.googleapis.com). Like any download, that request reaches Google&rsquo;s servers carrying the technical details a request normally carries, such as your device&rsquo;s IP address. We do not send Google any information about you, and Google&rsquo;s handling of that request is covered by Google&rsquo;s own privacy policy.</p>
+<p>Two technical points, so this policy is exact:</p>
+<ul>
+  <li><strong>Your TVs.</strong> Commands and any text you type for search go directly from your phone to your TV on your home network, using the TV maker&rsquo;s own protocol. LG and Samsung connections are encrypted with TLS using the TV&rsquo;s own certificate, as those protocols require. Roku&rsquo;s control protocol uses ordinary HTTP on the local network, by Roku&rsquo;s design; it never leaves your home network.</li>
+  <li><strong>Google Fonts.</strong> When your phone is online, the app downloads its typefaces from Google Fonts (fonts.googleapis.com). Like any download, that request reaches Google&rsquo;s servers carrying the technical details a request normally carries, such as your device&rsquo;s IP address. We do not send Google any information about you or your TVs, and Google&rsquo;s handling of that request is covered by Google&rsquo;s own privacy policy.</li>
+</ul>
 <p>If you tap a link inside the app that leads outside it (for example, to a page about one of our other apps), the link opens in your browser, and the site you visit is governed by its own privacy policy.</p>
 <p>Google Play processes your subscription payment under Google&rsquo;s own privacy policy. We receive only the subscription status Google needs to confirm your purchase (for example, whether a subscription is active); we never receive your payment card number.</p>
 
-<h2>6. How long your data is kept, and deletion</h2>
-<p>RemoteCan keeps no records about you, on your phone or anywhere else. The app has no account and no history of your activity to keep. The only files held in the app&rsquo;s own storage on your phone are its bundled screens and, once downloaded, its typefaces. You can remove them at any time:</p>
+<h2>7. How long your data is kept, and deletion</h2>
+<p>The only information RemoteCan keeps is the TV list and pairing credentials described in section 3, and it is kept only on your phone, for as long as you keep the TV in the app. You can remove it at any time:</p>
 <ul>
+  <li>Remove a TV inside the app to delete that TV and its pairing.</li>
   <li>Clear the app&rsquo;s storage in your phone&rsquo;s settings to delete everything RemoteCan holds.</li>
   <li>Uninstall the app to delete everything RemoteCan holds.</li>
 </ul>
 <p>Because nothing is stored on our servers, there is no server copy for us to delete. Cancelling a subscription is separate: it stops future charges through Google Play.</p>
 
-<h2>7. Your rights</h2>
-<p>Because we do not collect or hold your personal information, most access, correction, and deletion requests are answered by the controls already on your phone, described in section 6. If you have contacted us by email and want that correspondence deleted, write to us at the address in section 9 and we will delete it, subject to any legal requirement to retain records.</p>
+<h2>8. Your rights</h2>
+<p>Because we do not collect or hold your personal information, most access, correction, and deletion requests are answered by the controls already on your phone, described in section 7. If you have contacted us by email and want that correspondence deleted, write to us at the address in section 10 and we will delete it, subject to any legal requirement to retain records.</p>
 
-<h2>8. Children</h2>
+<h2>9. Children</h2>
 <p>RemoteCan is not directed at children, and we do not knowingly collect personal information from anyone, including children.</p>
 
-<h2>9. Contact</h2>
+<h2>10. Contact</h2>
 <p>Questions about this policy or about privacy in RemoteCan:</p>
 <p>1372360 B.C. Ltd. (RemoteCan)<br>
 Fort St. John, British Columbia, Canada<br>
 Email: <a href="mailto:trekcanapp@gmail.com">trekcanapp@gmail.com</a></p>
 
-<h2>10. Changes to this policy</h2>
-<p>We may update this policy from time to time. The current version will always be available at this address, with the date it was last updated shown at the top. If a future version of RemoteCan ever changes how data is handled &mdash; including a version that connects to real TVs over your Wi-Fi network &mdash; this policy will be updated to describe the change before or at the time it takes effect.</p>
+<h2>11. Changes to this policy</h2>
+<p>We may update this policy from time to time. The current version will always be available at this address, with the date it was last updated shown at the top. If a future version of RemoteCan ever changes how data is handled, this policy will be updated to describe the change before or at the time it takes effect.</p>
 
 </main>
 </body>
